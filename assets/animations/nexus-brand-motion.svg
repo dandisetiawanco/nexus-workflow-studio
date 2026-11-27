@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-labelledby="t1 d1">
+  <title id="t1">NEXUS Brand Motion — Interconnected Pathway</title>
+  <desc id="d1">Conceptual brand animation tracing signal movement across the directed 3-node NEXUS ribbon mark.</desc>
+  <defs>
+    <style>
+      .trace { stroke-dasharray: 28 190; animation: ribbon 2.8s ease-in-out infinite; }
+      .dot1 { animation: d1p 2.8s ease-in-out infinite; }
+      .dot2 { animation: d2p 2.8s ease-in-out infinite; }
+      .dot3 { animation: d3p 2.8s ease-in-out infinite; }
+      @keyframes ribbon {
+        0% { stroke-dashoffset: 218; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes d1p { 0%, 100% { r: 6; } 18% { r: 8.5; } 40% { r: 6; } }
+      @keyframes d2p { 0%, 30%, 100% { r: 7; } 52% { r: 9.5; } 75% { r: 7; } }
+      @keyframes d3p { 0%, 60%, 100% { r: 6; } 85% { r: 8.5; } }
+      @media (prefers-reduced-motion: reduce) { .trace, .dot1, .dot2, .dot3 { animation: none; } }
+    </style>
+  </defs>
+  <rect width="880" height="240" rx="14" fill="#0D1422" stroke="#24344E"/>
+  <!-- Left Mark Container -->
+  <g transform="translate(64, 48)">
+    <rect width="144" height="144" rx="32" fill="#141E30" stroke="#2B3950" stroke-width="1.5"/>
+    <path d="M 40 104 L 40 48 C 40 34 54 34 62 46 L 82 98 C 90 110 104 110 104 96 L 104 40" fill="none" stroke="#1E3A6D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="trace" d="M 40 104 L 40 48 C 40 34 54 34 62 46 L 82 98 C 90 110 104 110 104 96 L 104 40" fill="none" stroke="#4D8DFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="dot1" cx="40" cy="104" r="6" fill="#FFFFFF" stroke="#0866FF" stroke-width="2.5"/>
+    <circle class="dot2" cx="72" cy="72" r="7" fill="#E7F1FF" stroke="#0866FF" stroke-width="2.8"/>
+    <circle class="dot3" cx="104" cy="40" r="6" fill="#86EFAC" stroke="#16A34A" stroke-width="2.5"/>
+  </g>
+  <!-- Right Brand Typography -->
+  <g transform="translate(248, 72)">
+    <text x="0" y="0" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.4">ANIMATION 01 · BRAND MOTION CONCEPT</text>
+    <text x="0" y="54" fill="#FFFFFF" font-family="Avenir Next, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="4.5">NEXUS</text>
+    <text x="0" y="88" fill="#4D8DFF" font-family="Avenir Next, -apple-system, sans-serif" font-size="20" font-weight="600">Intelligence, connected.</text>
+    <text x="0" y="118" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="11">Input Node (Trigger) -&gt; Orchestration Hub (AI) -&gt; Output Node (Verified Delivery)</text>
+  </g>
+</svg>

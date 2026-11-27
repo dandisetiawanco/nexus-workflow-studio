@@ -1,0 +1,43 @@
+# macOS & OS artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+
+# Temporary files & caches
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+tmp/
+temp/
+__pycache__/
+*.py[cod]
+
+# Environment secrets, keys & tokens
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.secret
+secrets/
+credentials.json
+service-account*.json
+
+# Local agent, MCP & editor configs
+.gemini/
+.antigravity/
+.claude/
+.cursor/
+.vscode/
+.idea/
+mcp_config.json
+*mcp*.local.json
+
+# Backup design artifacts
+*.figcraft.bak
+*.figcraft.tmp

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="tArch dArch">
+  <title id="tArch">NEXUS Intelligence, Connected — Multi-Branch Workflow Architecture</title>
+  <desc id="dArch">Proposed multi-branch customer support workflow architecture from Webhook Trigger through Request Validation, Context Retrieval, AI Classification, Conditional Router, five specialist and resilience branches, and convergence into Response Delivery and Execution Logging.</desc>
+  <rect width="1200" height="560" rx="14" fill="#F8FAFC" stroke="#D5DCE6"/>
+  <rect width="1200" height="56" rx="14" fill="#101C35"/>
+  <rect x="0" y="42" width="1200" height="14" fill="#101C35"/>
+  <text x="28" y="34" fill="#FFFFFF" font-family="Avenir Next, -apple-system, sans-serif" font-size="16" font-weight="700">INTELLIGENCE, CONNECTED  /  CUSTOMER INTELLIGENCE &amp; AUTONOMOUS SUPPORT ARCHITECTURE</text>
+  <text x="1172" y="34" text-anchor="end" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5">23 DESIGNED NODES · 5 ROUTING PATHS</text>
+
+  <!-- Stage Group Frames -->
+  <rect x="20" y="76" width="196" height="456" rx="12" fill="#EEF5FF" stroke="#BFD7FE" stroke-dasharray="5 4"/>
+  <text x="34" y="98" fill="#0047C7" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">01 INGESTION &amp; CONTEXT</text>
+
+  <rect x="236" y="138" width="198" height="332" rx="12" fill="#F5F2FF" stroke="#D8CCFA" stroke-dasharray="5 4"/>
+  <text x="250" y="160" fill="#5E38B0" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">02 AI TRIAGE &amp; ROUTER</text>
+
+  <rect x="464" y="76" width="474" height="456" rx="12" fill="#FFFFFF" stroke="#E1E6EF" stroke-dasharray="5 4"/>
+  <text x="480" y="98" fill="#17243C" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">03 SPECIALIST, HUMAN APPROVAL &amp; RECOVERY BRANCHES</text>
+
+  <rect x="964" y="176" width="216" height="252" rx="12" fill="#F0FDF5" stroke="#BBF7D0" stroke-dasharray="5 4"/>
+  <text x="978" y="198" fill="#137A38" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">04 CONVERGENCE &amp; AUDIT</text>
+
+  <!-- Stage 1 Vertical Connectors -->
+  <line x1="118" y1="164" x2="118" y2="206" stroke="#0866FF" stroke-width="2.2"/>
+  <line x1="118" y1="262" x2="118" y2="304" stroke="#0866FF" stroke-width="2.2"/>
+  <line x1="118" y1="360" x2="118" y2="402" stroke="#0F766E" stroke-width="2.2"/>
+  <!-- Stage 1 -> Stage 2 Bezier -->
+  <path d="M 200 430 C 224 430, 224 218, 252 218" fill="none" stroke="#0866FF" stroke-width="2.2"/>
+  <line x1="335" y1="246" x2="335" y2="292" stroke="#0866FF" stroke-width="2.2"/>
+  <line x1="335" y1="350" x2="335" y2="394" stroke="#7954C9" stroke-width="2.4"/>
+
+  <!-- Router -> 5 Branches -->
+  <path d="M 418 422 C 446 422, 444 140, 484 140" fill="none" stroke="#0866FF" stroke-width="2.2"/>
+  <path d="M 418 422 C 446 422, 444 222, 484 222" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <path d="M 418 422 C 446 422, 444 304, 484 304" fill="none" stroke="#16A34A" stroke-width="3"/>
+  <path d="M 418 422 C 446 422, 444 386, 484 386" fill="none" stroke="#7954C9" stroke-width="2.2"/>
+  <path d="M 418 422 C 446 422, 444 472, 484 472" fill="none" stroke="#DC4545" stroke-width="2.2" stroke-dasharray="6 4"/>
+
+  <!-- Convergence Curves -> Response Delivery -->
+  <path d="M 918 140 C 950 140, 944 260, 984 260" fill="none" stroke="#0866FF" stroke-width="2"/>
+  <path d="M 918 222 C 948 222, 944 264, 984 264" fill="none" stroke="#D97706" stroke-width="2"/>
+  <path d="M 918 304 C 948 304, 944 270, 984 270" fill="none" stroke="#16A34A" stroke-width="3"/>
+  <path d="M 918 386 C 950 386, 944 276, 984 276" fill="none" stroke="#7954C9" stroke-width="2"/>
+  <path d="M 918 472 C 954 472, 948 282, 984 282" fill="none" stroke="#16A34A" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="1072" y1="298" x2="1072" y2="344" stroke="#16A34A" stroke-width="2.6"/>
+
+  <!-- Stage 1 Nodes -->
+  <g transform="translate(36, 112)"><rect width="164" height="52" rx="8" fill="#FFFFFF" stroke="#0866FF" stroke-width="1.5"/><text x="12" y="23" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Webhook Trigger</text><text x="12" y="40" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">POST /v1/support</text></g>
+  <g transform="translate(36, 206)"><rect width="164" height="56" rx="8" fill="#FFFFFF" stroke="#D5DCE6" stroke-width="1.3"/><text x="12" y="24" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Request Validation</text><text x="12" y="42" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">HMAC + JSON Schema</text></g>
+  <g transform="translate(36, 304)"><rect width="164" height="56" rx="8" fill="#FFFFFF" stroke="#D5DCE6" stroke-width="1.3"/><text x="12" y="24" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Normalize Payload</text><text x="12" y="42" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Transform + Mask PII</text></g>
+  <g transform="translate(36, 402)"><rect width="164" height="56" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.4"/><text x="12" y="24" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Context Retrieval</text><text x="12" y="42" fill="#0F766E" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">CRM + Vector RAG</text></g>
+
+  <!-- Stage 2 Nodes -->
+  <g transform="translate(252, 190)"><rect width="166" height="56" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.4"/><text x="12" y="24" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Knowledge Search</text><text x="12" y="42" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Top-6 Cosine RAG</text></g>
+  <g transform="translate(252, 292)"><rect width="166" height="58" rx="8" fill="#F3F7FF" stroke="#0866FF" stroke-width="2.2"/><text x="12" y="25" fill="#0866FF" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">AI Classification</text><text x="12" y="43" fill="#0047C7" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Intent + Confidence</text></g>
+  <g transform="translate(252, 394)"><rect width="166" height="56" rx="8" fill="#F1ECFF" stroke="#7954C9" stroke-width="1.8"/><text x="12" y="24" fill="#5E38B0" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Conditional Router</text><text x="12" y="42" fill="#5E38B0" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Deterministic Switch</text></g>
+
+  <!-- Stage 3 Branches -->
+  <g transform="translate(484, 114)"><rect width="434" height="52" rx="8" fill="#F3F7FF" stroke="#0866FF" stroke-width="1.4"/><text x="14" y="22" fill="#0047C7" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Branch A · General Support</text><text x="14" y="39" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Knowledge Retrieval Agent -&gt; Generate Reply -&gt; Confidence &gt;= 0.85</text></g>
+  <g transform="translate(484, 196)"><rect width="434" height="52" rx="8" fill="#FFFDF5" stroke="#D97706" stroke-width="1.5"/><text x="14" y="22" fill="#A35200" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Branch A2 · Human Approval Gate</text><text x="14" y="39" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Triggered when Confidence &lt; 0.85 or High-Value SLA -&gt; Operator Review</text></g>
+  <g transform="translate(484, 278)"><rect width="434" height="52" rx="8" fill="#E8F7EE" stroke="#16A34A" stroke-width="2"/><text x="14" y="22" fill="#137A38" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Branch B · Billing Specialist (Active Path)</text><text x="14" y="39" fill="#137A38" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Billing Record -&gt; Billing Agent -&gt; Policy Validation -&gt; Verified Reply</text></g>
+  <g transform="translate(484, 360)"><rect width="434" height="52" rx="8" fill="#F5F2FF" stroke="#7954C9" stroke-width="1.4"/><text x="14" y="22" fill="#5E38B0" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Branch C · Technical Specialist</text><text x="14" y="39" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Technical Agent -&gt; Diagnostic API -&gt; Resolution Agent</text></g>
+  <g transform="translate(484, 446)"><rect width="434" height="52" rx="8" fill="#FDECEC" stroke="#DC4545" stroke-width="1.5"/><text x="14" y="22" fill="#B92626" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Branch D · Deterministic Error Recovery</text><text x="14" y="39" fill="#B92626" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Retry Controller (3x) -&gt; Fallback AI Model -&gt; Recover or Escalation Queue</text></g>
+
+  <!-- Stage 4 Convergence -->
+  <g transform="translate(984, 240)"><rect width="176" height="58" rx="8" fill="#F3F7FF" stroke="#0866FF" stroke-width="2"/><text x="14" y="25" fill="#0047C7" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Response Delivery</text><text x="14" y="43" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Webhook / Slack Out</text></g>
+  <g transform="translate(984, 344)"><rect width="176" height="58" rx="8" fill="#101C35" stroke="#16A34A" stroke-width="1.8"/><text x="14" y="25" fill="#86EFAC" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Execution Logging</text><text x="14" y="43" fill="#CBD5E1" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Audit Trail + Tokens</text></g>
+</svg>

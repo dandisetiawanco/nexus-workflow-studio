@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="tWf dWf">
+  <title id="tWf">NEXUS Design Engineering Production Workflow</title>
+  <desc id="dWf">End-to-end AI-assisted design engineering pipeline connecting Google Antigravity, FigCraft Desktop, FigCraft MCP, Astryx principles, Anti-Slop Mode 1, interactive prototyping, and visual audit.</desc>
+  <rect width="1200" height="280" rx="14" fill="#F8FAFC" stroke="#D5DCE6"/>
+  <rect width="1200" height="50" rx="14" fill="#101C35"/>
+  <rect x="0" y="36" width="1200" height="14" fill="#101C35"/>
+  <text x="26" y="31" fill="#FFFFFF" font-family="Avenir Next, -apple-system, sans-serif" font-size="15" font-weight="700">AI-ASSISTED DESIGN ENGINEERING PRODUCTION WORKFLOW</text>
+  <text x="1174" y="31" text-anchor="end" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5">TRANSPARENT STUDIO PIPELINE</text>
+
+  <!-- Connectors -->
+  <line x1="184" y1="146" x2="210" y2="146" stroke="#0866FF" stroke-width="2.2"/>
+  <line x1="366" y1="146" x2="392" y2="146" stroke="#0866FF" stroke-width="2.2"/>
+  <line x1="548" y1="146" x2="574" y2="146" stroke="#7954C9" stroke-width="2.2"/>
+  <line x1="730" y1="146" x2="756" y2="146" stroke="#D97706" stroke-width="2.2"/>
+  <line x1="912" y1="146" x2="938" y2="146" stroke="#16A34A" stroke-width="2.2"/>
+
+  <!-- 6 Pipeline Stages -->
+  <g transform="translate(28, 98)"><rect width="156" height="96" rx="10" fill="#FFFFFF" stroke="#0866FF" stroke-width="1.6"/><text x="14" y="26" fill="#0866FF" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">STAGE 01</text><text x="14" y="48" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">Google Antigravity</text><text x="14" y="68" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">Orchestration, UX brief</text><text x="14" y="83" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">&amp; token planning</text></g>
+
+  <g transform="translate(210, 98)"><rect width="156" height="96" rx="10" fill="#F3F7FF" stroke="#0866FF" stroke-width="1.8"/><text x="14" y="26" fill="#0047C7" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">STAGE 02</text><text x="14" y="48" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">FigCraft MCP Live</text><text x="14" y="68" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">Direct Desktop canvas</text><text x="14" y="83" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">streaming (85ms steps)</text></g>
+
+  <g transform="translate(392, 98)"><rect width="156" height="96" rx="10" fill="#FFFFFF" stroke="#7954C9" stroke-width="1.6"/><text x="14" y="26" fill="#5E38B0" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">STAGE 03</text><text x="14" y="48" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">Astryx Principles</text><text x="14" y="68" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">Semantic variables,</text><text x="14" y="83" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">focus &amp; WCAG AA</text></g>
+
+  <g transform="translate(574, 98)"><rect width="156" height="96" rx="10" fill="#FFFDF5" stroke="#D97706" stroke-width="1.6"/><text x="14" y="26" fill="#A35200" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">STAGE 04</text><text x="14" y="48" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">Anti-Slop Mode 1</text><text x="14" y="68" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">Continuous hierarchy,</text><text x="14" y="83" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">density &amp; copy filter</text></g>
+
+  <g transform="translate(756, 98)"><rect width="156" height="96" rx="10" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/><text x="14" y="26" fill="#137A38" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">STAGE 05</text><text x="14" y="48" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">System &amp; Prototype</text><text x="14" y="68" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">29 Components + 10</text><text x="14" y="83" fill="#55657D" font-family="Helvetica Neue, sans-serif" font-size="10.5">wired state transitions</text></g>
+
+  <g transform="translate(938, 98)"><rect width="234" height="96" rx="10" fill="#101C35" stroke="#22C55E" stroke-width="1.8"/><text x="16" y="26" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10" font-weight="700">STAGE 06 · VERIFIED</text><text x="16" y="48" fill="#FFFFFF" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">Visual Audit &amp; Packaging</text><text x="16" y="68" fill="#CBD5E1" font-family="Helvetica Neue, sans-serif" font-size="10.5">2x PNG inspection, JSON privacy</text><text x="16" y="83" fill="#CBD5E1" font-family="Helvetica Neue, sans-serif" font-size="10.5">audit &amp; GitHub showcase delivery</text></g>
+
+  <text x="28" y="244" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5">All canvas artboards, variables, components, and prototype transitions were built live inside FigCraft Desktop without headless Python builders.</text>
+</svg>

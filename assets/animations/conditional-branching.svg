@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Conditional Branching Visualization</title>
+  <desc id="d3">Conceptual animation showing a conditional router sequentially activating General Support, Billing Specialist, and Technical Diagnostic branches.</desc>
+  <defs>
+    <style>
+      .ba { stroke-dasharray: 8 8; animation: actA 6s linear infinite; }
+      .bb { stroke-dasharray: 8 8; animation: actB 6s linear infinite; }
+      .bc { stroke-dasharray: 8 8; animation: actC 6s linear infinite; }
+      .ca { animation: cardA 6s ease-in-out infinite; }
+      .cb { animation: cardB 6s ease-in-out infinite; }
+      .cc { animation: cardC 6s ease-in-out infinite; }
+      @keyframes actA { 0%, 30% { opacity: 1; stroke-dashoffset: 32; } 33%, 100% { opacity: 0.18; stroke-dashoffset: 0; } }
+      @keyframes actB { 0%, 33% { opacity: 0.18; stroke-dashoffset: 0; } 34%, 64% { opacity: 1; stroke-dashoffset: 32; } 67%, 100% { opacity: 0.18; stroke-dashoffset: 0; } }
+      @keyframes actC { 0%, 66% { opacity: 0.18; stroke-dashoffset: 0; } 67%, 97% { opacity: 1; stroke-dashoffset: 32; } 100% { opacity: 0.18; stroke-dashoffset: 0; } }
+      @keyframes cardA { 0%, 31% { opacity: 1; } 35%, 100% { opacity: 0.45; } }
+      @keyframes cardB { 0%, 32% { opacity: 0.45; } 35%, 65% { opacity: 1; } 68%, 100% { opacity: 0.45; } }
+      @keyframes cardC { 0%, 65% { opacity: 0.45; } 68%, 98% { opacity: 1; } 100% { opacity: 0.45; } }
+      @media (prefers-reduced-motion: reduce) { .ba, .bb, .bc, .ca, .cb, .cc { animation: none; opacity: 1; } }
+    </style>
+  </defs>
+  <rect width="1000" height="300" rx="14" fill="#0D1422" stroke="#24344E"/>
+  <text x="28" y="34" fill="#C4B5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1">ANIMATION 03 · CONCEPTUAL CONDITIONAL ROUTER ACTIVATION</text>
+
+  <!-- Input -> Router -->
+  <line x1="226" y1="154" x2="294" y2="154" stroke="#4D8DFF" stroke-width="2.4"/>
+  <!-- 3 Outgoing Bezier Curves -->
+  <path class="ba" d="M 488 154 C 546 154, 540 82, 608 82" fill="none" stroke="#4D8DFF" stroke-width="3" stroke-linecap="round"/>
+  <path class="bb" d="M 488 154 L 608 154" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/>
+  <path class="bc" d="M 488 154 C 546 154, 540 226, 608 226" fill="none" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Classifier Node -->
+  <g transform="translate(32, 120)">
+    <rect width="194" height="68" rx="10" fill="#162A4C" stroke="#4D8DFF" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#FFFFFF" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">Intent Classification</text>
+    <text x="16" y="49" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">intent + confidence</text>
+  </g>
+
+  <!-- Conditional Router -->
+  <g transform="translate(294, 120)">
+    <rect width="194" height="68" rx="10" fill="#251B3E" stroke="#A78BFA" stroke-width="2.2"/>
+    <text x="16" y="28" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="700">Conditional Router</text>
+    <text x="16" y="49" fill="#C4B5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">Switch · 3 Specialist Paths</text>
+  </g>
+
+  <!-- Branch Cards -->
+  <g class="ca" transform="translate(608, 52)">
+    <rect width="356" height="58" rx="10" fill="#141E30" stroke="#4D8DFF" stroke-width="2"/>
+    <text x="16" y="25" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Branch A · General Support + Confidence Gate</text>
+    <text x="16" y="44" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">intent == "general" -&gt; RAG Agent / Human Gate</text>
+  </g>
+  <g class="cb" transform="translate(608, 125)">
+    <rect width="356" height="58" rx="10" fill="#112D1E" stroke="#22C55E" stroke-width="2"/>
+    <text x="16" y="25" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Branch B · Billing Specialist + Policy Check</text>
+    <text x="16" y="44" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">intent == "billing" -&gt; SQL + Credit Validation</text>
+  </g>
+  <g class="cc" transform="translate(608, 198)">
+    <rect width="356" height="58" rx="10" fill="#251B3E" stroke="#A78BFA" stroke-width="2"/>
+    <text x="16" y="25" fill="#F5F3FF" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Branch C · Technical Specialist + Diagnostic API</text>
+    <text x="16" y="44" fill="#C4B5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">intent == "technical" -&gt; Trace + Resolution</text>
+  </g>
+</svg>

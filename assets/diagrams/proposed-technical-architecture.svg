@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="tTech dTech">
+  <title id="tTech">NEXUS Proposed Future Implementation Architecture</title>
+  <desc id="dTech">Seven-layer proposed technical architecture distinguishing User Interface, Workflow Definition Layer, Execution Engine, AI Agent Orchestration, Integration Adapters, Data Persistence, and Monitoring and Observability.</desc>
+  <rect width="1200" height="540" rx="14" fill="#0D1422" stroke="#24344E"/>
+  <rect width="1200" height="54" rx="14" fill="#141E30"/>
+  <rect x="0" y="40" width="1200" height="14" fill="#141E30"/>
+  <text x="28" y="33" fill="#FFFFFF" font-family="Avenir Next, -apple-system, sans-serif" font-size="15.5" font-weight="700">PROPOSED TECHNICAL ARCHITECTURE  (FUTURE IMPLEMENTATION BLUEPRINT)</text>
+  <rect x="936" y="14" width="236" height="26" rx="13" fill="#291E0B" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <text x="1054" y="30.5" text-anchor="middle" fill="#FCD34D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5" font-weight="700">PROPOSED SPEC · NOT YET BUILT</text>
+
+  <!-- Layer 01: User Interface -->
+  <g transform="translate(28, 76)">
+    <rect width="844" height="78" rx="10" fill="#162A4C" stroke="#4D8DFF" stroke-width="1.6"/>
+    <text x="18" y="25" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">01 · USER INTERFACE LAYER (FRONTEND STUDIO)</text>
+    <text x="18" y="52" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="13" font-weight="600">Next.js · React · TypeScript · React Flow / XYFlow · Astryx Components · StyleX Tokens</text>
+  </g>
+
+  <!-- Layer 02: Workflow Definition Layer -->
+  <g transform="translate(28, 170)">
+    <rect width="844" height="72" rx="10" fill="#141E30" stroke="#A78BFA" stroke-width="1.5"/>
+    <text x="18" y="25" fill="#C4B5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">02 · WORKFLOW DEFINITION LAYER (VERSIONED GRAPH SCHEMA)</text>
+    <text x="18" y="50" fill="#E2E8F0" font-family="Helvetica Neue, sans-serif" font-size="12.5">Declarative DAG JSON Schema · Port Type Validation · Environment Diffing (Dev / Staging / Prod)</text>
+  </g>
+
+  <!-- Layer 03: Execution Engine & Layer 04: AI Agent Orchestration -->
+  <g transform="translate(28, 258)">
+    <rect width="412" height="106" rx="10" fill="#141E30" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="18" y="25" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">03 · WORKFLOW EXECUTION ENGINE</text>
+    <text x="18" y="50" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="600">Python · FastAPI · Background Workers</text>
+    <text x="18" y="72" fill="#A6B4C8" font-family="Helvetica Neue, sans-serif" font-size="11.5">DAG Scheduler · Conditional Router · Retry State</text>
+    <text x="18" y="90" fill="#A6B4C8" font-family="Helvetica Neue, sans-serif" font-size="11.5">WebSocket / SSE Live Execution Event Streaming</text>
+  </g>
+
+  <g transform="translate(460, 258)">
+    <rect width="412" height="106" rx="10" fill="#251B3E" stroke="#A78BFA" stroke-width="1.5"/>
+    <text x="18" y="25" fill="#C4B5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">04 · AI AGENT ORCHESTRATION LAYER</text>
+    <text x="18" y="50" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="600">Multi-Provider LLM Adapters &amp; Tool Runtime</text>
+    <text x="18" y="72" fill="#CBD5E1" font-family="Helvetica Neue, sans-serif" font-size="11.5">Structured JSON Enforcement · Confidence Gates</text>
+    <text x="18" y="90" fill="#CBD5E1" font-family="Helvetica Neue, sans-serif" font-size="11.5">Vector RAG Retrieval · Automatic Fallback Switching</text>
+  </g>
+
+  <!-- Layer 05: Integration Adapters & Layer 06: Data Persistence -->
+  <g transform="translate(28, 382)">
+    <rect width="412" height="106" rx="10" fill="#141E30" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="18" y="25" fill="#FCD34D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">05 · INTEGRATION ADAPTERS</text>
+    <text x="18" y="50" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="600">Sandboxed Connector &amp; Webhook Gateway</text>
+    <text x="18" y="72" fill="#A6B4C8" font-family="Helvetica Neue, sans-serif" font-size="11.5">REST / GraphQL · Webhooks · Slack · GitHub · SQL</text>
+    <text x="18" y="90" fill="#A6B4C8" font-family="Helvetica Neue, sans-serif" font-size="11.5">Scoped Vault Secrets · Rate Limiting &amp; Circuit Breakers</text>
+  </g>
+
+  <g transform="translate(460, 382)">
+    <rect width="412" height="106" rx="10" fill="#141E30" stroke="#4D8DFF" stroke-width="1.5"/>
+    <text x="18" y="25" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">06 · DATA PERSISTENCE &amp; STATE</text>
+    <text x="18" y="50" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12.5" font-weight="600">PostgreSQL + pgvector · Redis Queues</text>
+    <text x="18" y="72" fill="#A6B4C8" font-family="Helvetica Neue, sans-serif" font-size="11.5">Workflow Definitions · Execution Runs · Audit Trail</text>
+    <text x="18" y="90" fill="#A6B4C8" font-family="Helvetica Neue, sans-serif" font-size="11.5">Semantic Vector Embeddings · Approval State Locks</text>
+  </g>
+
+  <!-- Right Vertical Pillar Layer 07: Monitoring & Observability -->
+  <g transform="translate(894, 76)">
+    <rect width="278" height="412" rx="10" fill="#112D1E" stroke="#22C55E" stroke-width="1.6"/>
+    <text x="20" y="28" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">07 · OBSERVABILITY &amp; GOVERNANCE</text>
+    <line x1="20" y1="42" x2="258" y2="42" stroke="#1F5135" stroke-width="1"/>
+    <text x="20" y="76" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="13" font-weight="700">Execution Span Tracing</text>
+    <text x="20" y="96" fill="#A7F3D0" font-family="Helvetica Neue, sans-serif" font-size="11.5">Per-node latency waterfalls &amp; JSON</text>
+    <text x="20" y="138" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="13" font-weight="700">Token &amp; Cost Telemetry</text>
+    <text x="20" y="158" fill="#A7F3D0" font-family="Helvetica Neue, sans-serif" font-size="11.5">Per-model spend &amp; budget guardrails</text>
+    <text x="20" y="200" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="13" font-weight="700">Failure &amp; Failover Metrics</text>
+    <text x="20" y="220" fill="#A7F3D0" font-family="Helvetica Neue, sans-serif" font-size="11.5">Retry counts &amp; escalation alerts</text>
+    <text x="20" y="262" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="13" font-weight="700">Human Approval Audit Log</text>
+    <text x="20" y="282" fill="#A7F3D0" font-family="Helvetica Neue, sans-serif" font-size="11.5">Immutable reviewer decisions &amp; SLA</text>
+    <text x="20" y="324" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="13" font-weight="700">RBAC &amp; Policy Controls</text>
+    <text x="20" y="344" fill="#A7F3D0" font-family="Helvetica Neue, sans-serif" font-size="11.5">Workspace roles &amp; masked secrets</text>
+  </g>
+
+  <text x="28" y="520" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">Disclosure: This diagram represents a proposed engineering architecture for future implementation phases. No backend runtime exists in this repository.</text>
+</svg>

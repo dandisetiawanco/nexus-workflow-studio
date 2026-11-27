@@ -1,0 +1,32 @@
+Copyright (c) 2026 NGOPREK DIGITAL / Dandi Setiawan. All Rights Reserved.
+
+NEXUS — Intelligent Workflow Studio
+Tagline: "Intelligence, connected."
+Creative Production: NGOPREK DIGITAL (https://www.ngoprekdigital.site/)
+
+PORTFOLIO VISIBILITY & USAGE NOTICE
+
+This repository is made publicly visible on GitHub solely for portfolio
+presentation, architectural review, and educational inspection.
+
+Permitted Use:
+- Viewing the documentation, previews, diagrams, and animated assets on GitHub.
+- Cloning this repository locally for non-commercial personal inspection and
+  opening `design/NEXUS-Workflow-Studio.figcraft` in FigCraft Desktop to explore
+  the design system, components, variables, and interactive prototype.
+
+Restricted Use (Without Prior Written Permission):
+- Commercial use, resale, sublicensing, or redistribution of the NEXUS brand
+  identity, logo mark, FigCraft design file, custom SVGs, previews, or
+  documentation as a template, UI kit, or competing product.
+- Removing or obscuring NGOPREK DIGITAL attribution or copyright notices.
+
+Third-Party Trademarks & Illustrative References:
+- References to third-party platforms, AI model providers, or developer tools
+  (such as FigCraft, Astryx, OpenAI, Google Gemini, Anthropic, Slack, GitHub,
+  PostgreSQL, Notion, or Google Drive) appear strictly for illustrative design
+  and proposed architecture context. All third-party names and trademarks belong
+  to their respective owners; no endorsement or official affiliation is implied.
+
+For licensing or collaboration inquiries, contact NGOPREK DIGITAL via
+https://www.ngoprekdigital.site/ or https://github.com/dandisetiawanco.

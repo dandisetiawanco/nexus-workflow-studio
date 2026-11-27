@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 310" width="1040" height="310" role="img" aria-labelledby="t4 d4">
+  <title id="t4">Failure and Automatic Recovery Animation</title>
+  <desc id="d4">Conceptual animation illustrating a primary API failure activating a Retry Controller, failing over to a Fallback AI Model, and converging to a successful output.</desc>
+  <defs>
+    <style>
+      .fail-pulse { animation: fp 4.2s ease-in-out infinite; }
+      .retry-flow { stroke-dasharray: 7 7; animation: rf 1.6s linear infinite; }
+      .rec-flow { stroke-dasharray: 8 8; animation: rf 1.6s linear infinite; }
+      .ok-glow { animation: og 4.2s ease-in-out infinite; }
+      @keyframes fp { 0%, 100% { stroke-opacity: 0.55; } 30%, 50% { stroke-opacity: 1; } }
+      @keyframes rf { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
+      @keyframes og { 0%, 55% { stroke-opacity: 0.45; } 75%, 100% { stroke-opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .fail-pulse, .retry-flow, .rec-flow, .ok-glow { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1040" height="310" rx="14" fill="#0D1422" stroke="#24344E"/>
+  <text x="28" y="34" fill="#FCA5A5" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1">ANIMATION 04 · CONCEPTUAL FAILURE &amp; DETERMINISTIC AUTO-RECOVERY</text>
+
+  <!-- Primary -> API Failure -->
+  <line x1="202" y1="106" x2="256" y2="106" stroke="#4D8DFF" stroke-width="2.4"/>
+  <!-- API Failure -> Retry Controller (Red Dashed) -->
+  <path class="retry-flow" d="M 352 138 C 352 198, 412 222, 464 222" fill="none" stroke="#F87171" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Retry Controller -> Fallback Model (Amber) -->
+  <line class="rec-flow" x1="628" y1="222" x2="674" y2="222" stroke="#F59E0B" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Fallback -> Successful Output (Green) -->
+  <path class="rec-flow" d="M 838 222 C 864 222, 858 106, 886 106" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Exhausted Retries -> Escalation Queue -->
+  <path d="M 546 254 L 546 284 L 886 284" fill="none" stroke="#5D1F25" stroke-width="1.6" stroke-dasharray="5 5"/>
+
+  <!-- Node 1: Primary Agent -->
+  <g transform="translate(28, 74)">
+    <rect width="174" height="64" rx="10" fill="#141E30" stroke="#4D8DFF" stroke-width="1.8"/>
+    <text x="14" y="27" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Primary Tech Agent</text>
+    <text x="14" y="47" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Invokes Diagnostic API</text>
+  </g>
+
+  <!-- Node 2: Failed API -->
+  <g transform="translate(256, 74)">
+    <rect class="fail-pulse" width="192" height="64" rx="10" fill="#351519" stroke="#F87171" stroke-width="2.6"/>
+    <text x="14" y="27" fill="#FEE2E2" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Diagnostic API [FAIL]</text>
+    <text x="14" y="47" fill="#FCA5A5" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">HTTP 504 · Timeout 30s</text>
+  </g>
+
+  <!-- Node 3: Retry Controller -->
+  <g transform="translate(464, 190)">
+    <rect width="164" height="64" rx="10" fill="#291E0B" stroke="#F59E0B" stroke-width="2.2"/>
+    <text x="14" y="27" fill="#FEF3C7" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Retry Controller</text>
+    <text x="14" y="47" fill="#FCD34D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">3x Backoff -&gt; Failover</text>
+  </g>
+
+  <!-- Node 4: Fallback AI Model -->
+  <g transform="translate(674, 190)">
+    <rect width="164" height="64" rx="10" fill="#141E30" stroke="#F59E0B" stroke-width="2"/>
+    <text x="14" y="27" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Fallback AI Model</text>
+    <text x="14" y="47" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Failover Model OK</text>
+  </g>
+
+  <!-- Node 5: Recovered Output -->
+  <g transform="translate(886, 74)">
+    <rect class="ok-glow" width="126" height="64" rx="10" fill="#112D1E" stroke="#22C55E" stroke-width="2.6"/>
+    <text x="14" y="27" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">Output OK</text>
+    <text x="14" y="47" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Zero Ticket Drop</text>
+  </g>
+
+  <!-- Node 6: Escalation Queue -->
+  <g transform="translate(886, 262)">
+    <rect width="126" height="34" rx="8" fill="#1F1215" stroke="#F87171" stroke-opacity="0.6"/>
+    <text x="63" y="21" text-anchor="middle" fill="#FCA5A5" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Escalation Queue</text>
+  </g>
+</svg>

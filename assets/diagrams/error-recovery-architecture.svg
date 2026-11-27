@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="tErr dErr">
+  <title id="tErr">NEXUS Intelligent Error Recovery Architecture</title>
+  <desc id="dErr">Proposed failure recovery pipeline showing Primary Agent, API Failure, Retry Controller, Fallback Model, Recovery Decision, Successful Output, and Escalation Queue.</desc>
+  <rect width="1200" height="400" rx="14" fill="#FFFFFF" stroke="#D5DCE6"/>
+  <rect width="1200" height="54" rx="14" fill="#101C35"/>
+  <rect x="0" y="40" width="1200" height="14" fill="#101C35"/>
+  <text x="28" y="33" fill="#FFFFFF" font-family="Avenir Next, -apple-system, sans-serif" font-size="15.5" font-weight="700">PROPOSED INTELLIGENT ERROR RECOVERY &amp; FAILOVER ARCHITECTURE</text>
+  <text x="1172" y="33" text-anchor="end" fill="#FCA5A5" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5">ZERO-DROP RESILIENCE CONCEPT</text>
+
+  <!-- Connectors -->
+  <line x1="196" y1="154" x2="246" y2="154" stroke="#0866FF" stroke-width="2.4"/>
+  <line x1="416" y1="154" x2="466" y2="154" stroke="#DC4545" stroke-width="2.6" stroke-dasharray="6 4"/>
+  <line x1="636" y1="154" x2="686" y2="154" stroke="#D97706" stroke-width="2.6"/>
+  <line x1="856" y1="154" x2="906" y2="154" stroke="#7954C9" stroke-width="2.4"/>
+  <!-- Decision -> Success -->
+  <path d="M 976 122 C 976 92, 1020 92, 1042 92" fill="none" stroke="#16A34A" stroke-width="3"/>
+  <!-- Decision -> Escalation -->
+  <path d="M 976 186 C 976 266, 1018 266, 1042 266" fill="none" stroke="#DC4545" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <!-- Retry Loopback -->
+  <path d="M 551 190 C 551 248, 331 248, 331 190" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="378" y="232" width="128" height="22" rx="11" fill="#FFF4DB" stroke="#FCD34D"/>
+  <text x="442" y="246.5" text-anchor="middle" fill="#A35200" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5" font-weight="700">Backoff 2s / 4s</text>
+
+  <!-- Stage Nodes -->
+  <g transform="translate(26, 118)"><rect width="170" height="72" rx="10" fill="#F3F7FF" stroke="#0866FF" stroke-width="1.8"/><text x="14" y="28" fill="#0047C7" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">01 Primary Agent</text><text x="14" y="48" fill="#55657D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">Technical Specialist</text></g>
+  <g transform="translate(246, 118)"><rect width="170" height="72" rx="10" fill="#FDECEC" stroke="#DC4545" stroke-width="2.2"/><text x="14" y="28" fill="#B92626" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">02 API Failure</text><text x="14" y="48" fill="#B92626" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">HTTP 504 / Timeout</text></g>
+  <g transform="translate(466, 118)"><rect width="170" height="72" rx="10" fill="#FFFDF5" stroke="#D97706" stroke-width="2"/><text x="14" y="28" fill="#A35200" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">03 Retry Controller</text><text x="14" y="48" fill="#A35200" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">3x Exp -&gt; Failover</text></g>
+  <g transform="translate(686, 118)"><rect width="170" height="72" rx="10" fill="#FFFDF5" stroke="#D97706" stroke-width="1.8"/><text x="14" y="28" fill="#17243C" font-family="Helvetica Neue, sans-serif" font-size="12" font-weight="700">04 Fallback Model</text><text x="14" y="48" fill="#A35200" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">Secondary Provider</text></g>
+  <g transform="translate(906, 122)"><rect width="104" height="64" rx="10" fill="#F1ECFF" stroke="#7954C9" stroke-width="2"/><text x="52" y="28" text-anchor="middle" fill="#5E38B0" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Recovery</text><text x="52" y="46" text-anchor="middle" fill="#5E38B0" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10">Valid?</text></g>
+
+  <!-- Right Outcome Nodes -->
+  <g transform="translate(1042, 66)"><rect width="136" height="62" rx="10" fill="#E8F7EE" stroke="#16A34A" stroke-width="2.2"/><text x="12" y="27" fill="#137A38" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Successful Output</text><text x="12" y="46" fill="#137A38" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Deliver + Audit</text></g>
+  <g transform="translate(1042, 236)"><rect width="136" height="62" rx="10" fill="#FDECEC" stroke="#DC4545" stroke-width="1.8"/><text x="12" y="27" fill="#B92626" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Escalation Queue</text><text x="12" y="46" fill="#B92626" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Ops Alert + Trace</text></g>
+
+  <!-- Policy Summary Strip -->
+  <rect x="26" y="324" width="1152" height="52" rx="10" fill="#F5F7FA" stroke="#E1E6EF"/>
+  <text x="46" y="354" fill="#17243C" font-family="SFMono-Regular, ui-monospace, monospace" font-size="11">Semantic Path Encoding:   Blue = Primary Flow   |   Red = Failure / Escalation   |   Amber = Retry / Failover   |   Green = Verified Recovery</text>
+</svg>

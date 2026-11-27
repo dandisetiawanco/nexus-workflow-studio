@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">NEXUS — Intelligent Workflow Studio</title>
+  <desc id="heroDesc">Animated architectural hero showing interconnected workflow nodes, branching logic, automatic failure recovery, and response convergence. Creative production by NGOPREK DIGITAL.</desc>
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#23334F"/>
+    </pattern>
+    <style>
+      .flow-blue { stroke-dasharray: 8 10; animation: flow 2.4s linear infinite; }
+      .flow-green { stroke-dasharray: 10 8; animation: flow 2.0s linear infinite; }
+      .flow-amber { stroke-dasharray: 6 10; animation: flow 3.0s linear infinite; }
+      .flow-red { stroke-dasharray: 6 6; animation: flow 1.8s linear infinite; }
+      .pulse-node { animation: nodePulse 3.6s ease-in-out infinite; }
+      .pulse-hub { animation: hubPulse 2.8s ease-in-out infinite; }
+      .pulse-ok { animation: okPulse 3.2s ease-in-out infinite; }
+      @keyframes flow {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { stroke-opacity: 0.65; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes hubPulse {
+        0%, 100% { opacity: 0.16; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes okPulse {
+        0%, 100% { stroke-width: 1.6; }
+        50% { stroke-width: 2.6; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-blue, .flow-green, .flow-amber, .flow-red, .pulse-node, .pulse-hub, .pulse-ok { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1200" height="440" rx="16" fill="#0D1422"/>
+  <rect width="1200" height="440" rx="16" fill="url(#dotGrid)" opacity="0.65"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#0866FF"/>
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="16" fill="none" stroke="#24344E" stroke-width="1"/>
+
+  <!-- Left Masthead Column -->
+  <g transform="translate(48, 46)">
+    <!-- NEXUS Geometric Mark -->
+    <rect x="0" y="0" width="52" height="52" rx="13" fill="#0866FF"/>
+    <path d="M 15 38 L 15 19 C 15 14 20 14 23 18 L 29 34 C 32 38 37 38 37 33 L 37 14" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="15" cy="38" r="3.2" fill="#FFFFFF"/>
+    <circle cx="26" cy="26" r="3.6" fill="#E7F1FF" stroke="#0047C7" stroke-width="1.3"/>
+    <circle cx="37" cy="14" r="3.2" fill="#FFFFFF"/>
+
+    <!-- Category Pill -->
+    <rect x="0" y="72" width="292" height="26" rx="13" fill="#162A4C" stroke="#4D8DFF" stroke-opacity="0.45"/>
+    <text x="146" y="89" text-anchor="middle" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">INTELLIGENT WORKFLOW STUDIO</text>
+
+    <!-- Wordmark & Tagline -->
+    <text x="0" y="156" fill="#FFFFFF" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="52" font-weight="700" letter-spacing="4.5">NEXUS</text>
+    <text x="2" y="192" fill="#4D8DFF" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="600">Intelligence, connected.</text>
+
+    <!-- Value Proposition -->
+    <text x="2" y="232" fill="#CBD5E1" font-family="Helvetica Neue, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">Visual AI agent orchestration, conditional routing,</text>
+    <text x="2" y="252" fill="#CBD5E1" font-family="Helvetica Neue, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">execution tracing, and deterministic error recovery.</text>
+
+    <!-- Subtle Divider + Studio Credit -->
+    <line x1="0" y1="286" x2="352" y2="286" stroke="#24344E" stroke-width="1"/>
+    <text x="0" y="314" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1">CREATIVE PRODUCTION BY</text>
+    <text x="0" y="338" fill="#F1F5F9" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.6">NGOPREK DIGITAL</text>
+    <text x="158" y="338" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="11.5">/  ngoprekdigital.site</text>
+  </g>
+
+  <!-- Right Live Animated Node Graph Stage -->
+  <g transform="translate(446, 36)">
+    <rect width="714" height="368" rx="14" fill="#101A2C" stroke="#263754" stroke-width="1.2"/>
+    <rect width="714" height="36" rx="14" fill="#141E30"/>
+    <rect x="0" y="24" width="714" height="12" fill="#141E30"/>
+    <line x1="0" y1="36" x2="714" y2="36" stroke="#24344E" stroke-width="1"/>
+    <circle cx="18" cy="18" r="4.5" fill="#2B3950"/>
+    <circle cx="34" cy="18" r="4.5" fill="#2B3950"/>
+    <circle cx="50" cy="18" r="4.5" fill="#2B3950"/>
+    <text x="72" y="22" fill="#CBD5E1" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">Customer Intelligence &amp; Autonomous Support  ·  v2.4</text>
+    <rect x="596" y="8" width="102" height="20" rx="10" fill="#112D1E" stroke="#22C55E" stroke-opacity="0.6"/>
+    <text x="647" y="21.5" text-anchor="middle" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600">CONCEPT FLOW</text>
+
+    <!-- Static Base Connectors -->
+    <path d="M 142 184 L 188 184" fill="none" stroke="#1E3A6D" stroke-width="2.4"/>
+    <path d="M 326 184 L 368 184" fill="none" stroke="#3B2B63" stroke-width="2.4"/>
+    <!-- Router -> Branch A (Human Gate) -->
+    <path d="M 412 184 C 440 184, 434 94, 468 94" fill="none" stroke="#533B12" stroke-width="2.2"/>
+    <!-- Router -> Branch B (Active Success) -->
+    <path d="M 412 184 L 468 184" fill="none" stroke="#154D2E" stroke-width="2.6"/>
+    <!-- Router -> Branch D (Failure -> Recovery) -->
+    <path d="M 412 184 C 440 184, 434 282, 468 282" fill="none" stroke="#5D1F25" stroke-width="2.2"/>
+    <!-- Convergence into Delivery -->
+    <path d="M 594 94 C 618 94, 610 174, 630 174" fill="none" stroke="#533B12" stroke-width="2"/>
+    <path d="M 594 184 L 630 184" fill="none" stroke="#154D2E" stroke-width="2.6"/>
+    <path d="M 594 282 C 618 282, 610 194, 630 194" fill="none" stroke="#154D2E" stroke-width="2.2"/>
+
+    <!-- Animated Signal Overlays -->
+    <path class="flow-blue" d="M 142 184 L 188 184" fill="none" stroke="#4D8DFF" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="flow-blue" d="M 326 184 L 368 184" fill="none" stroke="#A78BFA" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="flow-amber" d="M 412 184 C 440 184, 434 94, 468 94" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="flow-green" d="M 412 184 L 468 184" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/>
+    <path class="flow-red" d="M 412 184 C 440 184, 434 282, 468 282" fill="none" stroke="#F87171" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="flow-amber" d="M 594 94 C 618 94, 610 174, 630 174" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+    <path class="flow-green" d="M 594 184 L 630 184" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/>
+    <path class="flow-green" d="M 594 282 C 618 282, 610 194, 630 194" fill="none" stroke="#22C55E" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- Node 1: Trigger + RAG -->
+    <g transform="translate(22, 152)">
+      <rect width="120" height="64" rx="9" fill="#141E30" stroke="#4D8DFF" stroke-width="1.6"/>
+      <rect width="4" height="64" rx="2" fill="#4D8DFF"/>
+      <text x="14" y="26" fill="#F1F5F9" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Webhook + RAG</text>
+      <text x="14" y="45" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Validate · Top-6</text>
+      <circle cx="120" cy="32" r="3.5" fill="#4D8DFF"/>
+    </g>
+
+    <!-- Node 2: AI Intent Agent (Selected Hub) -->
+    <g transform="translate(188, 152)">
+      <rect class="pulse-hub" x="-6" y="-6" width="150" height="76" rx="13" fill="#0866FF"/>
+      <rect class="pulse-node" width="138" height="64" rx="9" fill="#162A4C" stroke="#4D8DFF" stroke-width="2.2"/>
+      <rect width="4" height="64" rx="2" fill="#4D8DFF"/>
+      <text x="14" y="26" fill="#FFFFFF" font-family="Helvetica Neue, sans-serif" font-size="11.5" font-weight="700">Intent AI Agent</text>
+      <text x="14" y="45" fill="#93C5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Classify · 0.94</text>
+      <circle cx="0" cy="32" r="3.5" fill="#4D8DFF"/>
+      <circle cx="138" cy="32" r="3.5" fill="#A78BFA"/>
+    </g>
+
+    <!-- Node 3: Conditional Router Diamond/Pill -->
+    <g transform="translate(368, 162)">
+      <rect width="44" height="44" rx="10" fill="#251B3E" stroke="#A78BFA" stroke-width="1.8"/>
+      <text x="22" y="26" text-anchor="middle" fill="#C4B5FD" font-family="SFMono-Regular, ui-monospace, monospace" font-size="11" font-weight="700">IF</text>
+    </g>
+
+    <!-- Branch A: Human Approval Gate -->
+    <g transform="translate(468, 66)">
+      <rect width="126" height="56" rx="9" fill="#291E0B" stroke="#F59E0B" stroke-width="1.5"/>
+      <rect width="4" height="56" rx="2" fill="#F59E0B"/>
+      <text x="13" y="24" fill="#FEF3C7" font-family="Helvetica Neue, sans-serif" font-size="11" font-weight="700">Human Gate</text>
+      <text x="13" y="42" fill="#FCD34D" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9">Conf &lt; 0.85</text>
+    </g>
+
+    <!-- Branch B: Active Specialist Success -->
+    <g transform="translate(468, 156)">
+      <rect class="pulse-ok" width="126" height="56" rx="9" fill="#112D1E" stroke="#22C55E" stroke-width="2"/>
+      <rect width="4" height="56" rx="2" fill="#22C55E"/>
+      <text x="13" y="24" fill="#ECFDF5" font-family="Helvetica Neue, sans-serif" font-size="11" font-weight="700">Billing Agent</text>
+      <text x="13" y="42" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9">Policy OK</text>
+    </g>
+
+    <!-- Branch D: Error Recovery Failover -->
+    <g transform="translate(468, 254)">
+      <rect width="126" height="56" rx="9" fill="#351519" stroke="#F87171" stroke-width="1.5"/>
+      <rect width="4" height="56" rx="2" fill="#F87171"/>
+      <text x="13" y="24" fill="#FEE2E2" font-family="Helvetica Neue, sans-serif" font-size="11" font-weight="700">Retry + Fallback</text>
+      <text x="13" y="42" fill="#FCA5A5" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9">504 -&gt; Recovered</text>
+    </g>
+
+    <!-- Terminal Convergence Node -->
+    <g transform="translate(630, 148)">
+      <rect width="68" height="72" rx="10" fill="#141E30" stroke="#22C55E" stroke-width="1.8"/>
+      <text x="34" y="33" text-anchor="middle" fill="#86EFAC" font-family="SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700">200</text>
+      <text x="34" y="51" text-anchor="middle" fill="#CBD5E1" font-family="Helvetica Neue, sans-serif" font-size="9.5" font-weight="600">Deliver</text>
+    </g>
+
+    <!-- Legend Footer -->
+    <line x1="22" y1="332" x2="692" y2="332" stroke="#1E2D45" stroke-width="1"/>
+    <circle cx="32" cy="350" r="3.5" fill="#4D8DFF"/>
+    <text x="42" y="353.5" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Data Flow</text>
+    <circle cx="132" cy="350" r="3.5" fill="#A78BFA"/>
+    <text x="142" y="353.5" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Router Logic</text>
+    <circle cx="246" cy="350" r="3.5" fill="#22C55E"/>
+    <text x="256" y="353.5" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Success Path</text>
+    <circle cx="364" cy="350" r="3.5" fill="#F59E0B"/>
+    <text x="374" y="353.5" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Human Approval</text>
+    <circle cx="496" cy="350" r="3.5" fill="#F87171"/>
+    <text x="506" y="353.5" fill="#94A3B8" font-family="SFMono-Regular, ui-monospace, monospace" font-size="9.5">Failover Recovery</text>
+  </g>
+</svg>
